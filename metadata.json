@@ -1,0 +1,6 @@
+{
+  "name": "MemoryMesh",
+  "description": "Conflict-Aware Long-Term AI Memory System with bitemporal tracking, hybrid conflict detection, stateful agent orchestration, knowledge graph, and context-aware RAG.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

@@ -1,0 +1,12 @@
+# Reference Python stack specification for MemoryMesh (optional Python tooling)
+# Note: The live AI Studio runtime executes the full-stack TypeScript/Express server (server.ts).
+fastapi>=0.115.0
+pydantic>=2.10.0
+sqlalchemy>=2.0.36
+google-genai>=1.0.0
+sentence-transformers>=3.3.0
+faiss-cpu>=1.9.0
+transformers>=4.47.0
+langgraph>=0.2.50
+networkx>=3.4.0
+pytest>=8.3.0
